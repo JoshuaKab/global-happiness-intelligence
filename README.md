@@ -6,7 +6,7 @@ An interactive data science platform analysing global happiness trends, investig
 
 Built using Python, Machine Learning, Explainable AI and Streamlit.
 
-[Click here]('https://global-happiness-intelligence.streamlit.app/')
+[Click here to view the page](https://global-happiness-intelligence.streamlit.app/)
 ---
 
 ## 📌 Project Overview
